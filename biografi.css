@@ -1,0 +1,175 @@
+/* ==========================================================
+   biografi.css — tambahan khusus halaman biografi
+   (dipakai bersama tampilan.css, jadi warna & font ikut situs)
+   ========================================================== */
+
+html{scroll-behavior:smooth}
+
+/* ----- layout: kolom kiri (rail) + konten ----- */
+@media (min-width:861px){
+  body{grid-template-columns:var(--kiri) minmax(0,1fr)}
+}
+.rail{
+  grid-column:1;min-width:0;position:sticky;top:var(--pad);align-self:start;
+  margin-top:calc(var(--menu-top) - var(--pad));
+  display:flex;flex-direction:column;gap:28px;
+}
+.rail .menu{position:static;margin-top:0;grid-column:auto;align-self:stretch;width:100%}
+main{grid-column:2}
+
+/* menu "B4NDS" tetap menyala karena halaman ini bagian dari BANDS */
+.item.aktif{background:var(--putih);color:#0a0a0a}
+.item.aktif span{background:none;-webkit-text-fill-color:#0a0a0a;color:#0a0a0a}
+
+/* ----- garis progres baca ----- */
+.progress{
+  position:fixed;top:0;left:0;right:0;height:2px;z-index:60;
+  background:var(--merah);transform:scaleX(0);transform-origin:left;
+}
+
+/* ----- daftar isi (scroll-spy) ----- */
+.toc{display:flex;flex-direction:column;gap:2px}
+.toc-judul{
+  font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+  opacity:.6;margin:0 0 8px 12px;
+}
+.toc a{
+  display:flex;gap:12px;align-items:baseline;padding:9px 12px;
+  text-decoration:none;font-size:13px;line-height:1.3;
+  border-left:1px solid var(--garis);opacity:.65;
+  transition:opacity .25s ease,border-color .25s ease,background .25s ease,padding-left .25s ease;
+}
+.toc a b{font-weight:600;font-size:11px;color:var(--merah);letter-spacing:.5px}
+.toc a:hover,.toc a:focus-visible{opacity:1;background:rgba(241,238,233,.06);padding-left:16px}
+.toc a.on{opacity:1;border-left-color:var(--merah);background:rgba(241,238,233,.06)}
+
+/* ----- intro ----- */
+.intro{max-width:64ch;line-height:1.7;opacity:.9;margin-bottom:8px}
+.balik{
+  display:inline-block;margin-left:6px;font-size:14px;font-weight:500;
+  background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;
+  text-decoration:none;transition:background-size .3s ease,opacity .3s ease;opacity:.85;
+}
+.balik:hover,.balik:focus-visible{opacity:1;background-size:0 1px}
+
+/* ----- satu bagian band ----- */
+.bio{padding:64px 0 28px;border-top:1px solid var(--garis);margin-top:40px;scroll-margin-top:24px}
+.bio:first-of-type{margin-top:32px}
+.eyebrow{
+  display:flex;align-items:center;gap:12px;
+  font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;opacity:.85;margin-bottom:14px;
+}
+.eyebrow span{color:var(--merah)}
+.eyebrow::after{content:"";flex:0 0 56px;height:1px;background:var(--garis)}
+.bio h2{
+  font-family:'Playfair Display',serif;font-weight:700;
+  font-size:clamp(44px,7vw,104px);line-height:1;letter-spacing:-2px;padding-bottom:.1em;
+  background:var(--perak);-webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+}
+.lead{font-size:clamp(17px,1.5vw,21px);line-height:1.6;max-width:62ch;opacity:.92;margin:6px 0 28px}
+
+/* kotak fakta singkat */
+.fakta{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));
+  gap:1px;background:var(--garis);border:1px solid var(--garis);max-width:980px;
+}
+.fakta div{background:rgba(7,9,11,.78);padding:14px 16px;-webkit-backdrop-filter: blur(8px); backdrop-filter:blur(8px);transition:background .25s ease}
+.fakta div:hover{background:rgba(20,24,28,.9)}
+.fakta dt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;opacity:.6;margin-bottom:6px}
+.fakta dd{font-size:14px;line-height:1.4}
+
+/* ----- isi: timeline + kartu samping ----- */
+.bio-grid{
+  display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:48px;margin-top:48px;align-items:start;
+}
+.label{
+  font-family:'Archivo',sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;
+  display:flex;align-items:center;gap:10px;margin-bottom:18px;opacity:.85;
+}
+.label::before{content:"";width:6px;height:6px;background:var(--merah);transform:rotate(45deg)}
+
+/* timeline */
+.timeline{list-style:none}
+.tl{
+  position:relative;display:grid;grid-template-columns:92px minmax(0,1fr);column-gap:38px;
+  padding:0 0 38px;
+}
+.tl::before{ /* garis vertikal */
+  content:"";position:absolute;left:111px;top:12px;bottom:-4px;width:1px;background:var(--garis);
+}
+.tl:last-child::before{display:none}
+.tl::after{ /* titik berlian */
+  content:"";position:absolute;left:106px;top:9px;width:9px;height:9px;
+  border:1px solid var(--putih);background:#07090b;transform:rotate(45deg);
+  transition:background .25s ease,border-color .25s ease,transform .25s ease;
+}
+.tl:hover::after{background:var(--merah);border-color:var(--merah);transform:rotate(45deg) scale(1.25)}
+.tl time{
+  font-family:'Playfair Display',serif;font-weight:600;font-size:22px;line-height:1.1;
+  text-align:right;padding-top:2px;white-space:nowrap;
+}
+.tl h4{font-family:'Playfair Display',serif;font-weight:600;font-size:22px;line-height:1.25;margin-bottom:8px}
+.tl p{font-size:15px;line-height:1.75;opacity:.88;max-width:62ch}
+.tl.terkini::after{background:var(--merah);border-color:var(--merah)}
+.tl.terkini time{color:var(--merah)}
+
+/* kartu samping (ikut menempel saat scroll) */
+.bio-side{display:flex;flex-direction:column;gap:16px;position:sticky;top:var(--pad)}
+.kartu{
+  border:1px solid var(--garis);background:rgba(5,7,9,.58);-webkit-backdrop-filter: blur(10px); backdrop-filter:blur(10px);
+  padding:20px 20px 18px;
+  transition:border-color .3s ease,transform .3s ease,background .3s ease;
+}
+.kartu:hover{border-color:var(--putih);transform:translateY(-2px);background:rgba(10,13,16,.72)}
+.anggota{list-style:none}
+.anggota li{display:flex;flex-direction:column;gap:2px;padding:9px 0;border-top:1px dashed var(--garis)}
+.anggota li:first-child{border-top:0;padding-top:0}
+.anggota b{font-weight:600;font-size:15px}
+.anggota span{font-size:12.5px;opacity:.7}
+.kenang{margin-top:14px;padding-top:12px;border-top:1px solid var(--garis);font-size:12.5px;line-height:1.55;opacity:.7;font-style:italic}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{
+  border:1px solid var(--garis);padding:6px 10px;font-size:12.5px;line-height:1.3;
+  transition:border-color .25s ease,background .25s ease;
+}
+.chips li:hover{border-color:var(--putih);background:rgba(241,238,233,.07)}
+.chips i{font-style:normal;color:var(--merah);font-weight:600;margin-right:7px}
+.sorot{border-left:2px solid var(--merah)}
+.sorot p{font-size:14px;line-height:1.65;opacity:.9}
+
+/* tombol di bawah tiap band */
+.bio-foot{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px;padding-top:4px}
+.bio-foot .tombol{margin-top:0}
+.tombol.ghost{border-color:var(--garis)}
+.tombol.ghost:hover,.tombol.ghost:focus-visible{border-color:var(--putih)}
+
+/* ----- animasi muncul saat discroll (hanya aktif jika JS jalan) ----- */
+.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.js .reveal.in{opacity:1;transform:none}
+.js .kartu.reveal.in:hover{transform:translateY(-2px)}
+
+/* ----- responsif ----- */
+@media (max-width:1180px){
+  .bio-grid{grid-template-columns:minmax(0,1fr);gap:36px}
+  .bio-side{position:static;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+}
+@media (max-width:860px){
+  .rail{grid-column:1;position:static;margin-top:0;gap:14px}
+  .toc{flex-direction:row;flex-wrap:wrap;gap:6px}
+  .toc-judul{display:none}
+  .toc a{border:1px solid var(--garis);padding:8px 12px}
+  .toc a.on{border-color:var(--merah)}
+  .bio{padding-top:44px}
+}
+@media (max-width:560px){
+  .tl{grid-template-columns:1fr;column-gap:0;padding-left:24px;padding-bottom:30px}
+  .tl::before{left:4px}
+  .tl::after{left:0}
+  .tl time{text-align:left;margin-bottom:4px;font-size:18px}
+  .tl h4{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+}

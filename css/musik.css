@@ -1,0 +1,117 @@
+/* ==========================================================
+   musik.css — khusus halaman album (musik.html)
+   Indeks sampul per artis + jendela detail album
+   ========================================================== */
+
+html{scroll-behavior:smooth}
+html.dialog-open{overflow:hidden}
+
+/* ===== BAGIAN PER ARTIS ===== */
+.artis{padding:56px 0 20px;border-top:1px solid var(--garis);margin-top:36px;scroll-margin-top:24px}
+.artis:first-of-type{margin-top:28px}
+.artis h2{
+  font-family:'Playfair Display',serif;font-weight:700;
+  font-size:clamp(36px,5vw,72px);line-height:1;letter-spacing:-1.5px;padding-bottom:.1em;
+  background:var(--perak);-webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+}
+.artis-meta{margin:6px 0 28px;font-size:14px;opacity:.85;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center}
+.artis-meta .band-link{font-weight:500}
+
+/* ===== RAK SAMPUL ===== */
+.rak{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--pad)}
+.sampul{
+  display:block;width:100%;padding:0;text-align:left;cursor:pointer;
+  background:none;border:0;color:inherit;font:inherit;
+}
+.sampul .gambar{
+  position:relative;display:block;aspect-ratio:1;overflow:hidden;
+  border:1px solid var(--garis);background:#0c1013;
+  transition:border-color .3s ease,transform .3s ease,box-shadow .3s ease;
+}
+.sampul img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.sampul .lihat{
+  position:absolute;left:0;right:0;bottom:0;padding:34px 14px 12px;
+  font-size:12.5px;font-weight:500;letter-spacing:.3px;
+  background:linear-gradient(0deg,rgba(0,0,0,.82),transparent);
+  opacity:0;transform:translateY(8px);transition:opacity .3s ease,transform .3s ease;
+}
+.sampul .cap{display:flex;flex-direction:column;gap:2px;margin-top:12px}
+.sampul .cap i{font-style:normal;font-size:13px;font-weight:600;color:var(--merah);letter-spacing:.5px}
+.sampul .cap b{font-family:'Playfair Display',serif;font-weight:600;font-size:19px;line-height:1.2}
+.sampul .cap em{font-style:normal;font-size:12px;opacity:.65}
+.sampul:hover .gambar,.sampul:focus-visible .gambar{border-color:var(--putih);transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.45)}
+.sampul:hover img,.sampul:focus-visible img{transform:scale(1.05)}
+.sampul:hover .lihat,.sampul:focus-visible .lihat{opacity:1;transform:none}
+.sampul:focus-visible{outline:2px solid var(--putih);outline-offset:4px}
+
+/* ===== JENDELA DETAIL ALBUM (<dialog>) ===== */
+.detail-album{
+  width:min(1040px,calc(100vw - 32px));max-height:calc(100vh - 48px);
+  margin:auto;padding:0;overflow:hidden;
+  color:var(--putih);background:#07090b;border:1px solid var(--garis);
+}
+.detail-album::backdrop{background:rgba(3,4,5,.8);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.detail-album[open]{display:flex;flex-direction:column;animation:da-masuk .35s ease}
+@keyframes da-masuk{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.da-tutup{
+  position:absolute;top:10px;right:12px;z-index:3;width:40px;height:40px;
+  background:rgba(7,9,11,.7);border:1px solid var(--garis);color:var(--putih);
+  font-size:18px;cursor:pointer;transition:background .25s ease,color .25s ease,border-color .25s ease;
+}
+.da-tutup:hover,.da-tutup:focus-visible{background:var(--putih);color:#0a0a0a;border-color:var(--putih)}
+
+.da-isi{display:grid;grid-template-columns:minmax(0,380px) minmax(0,1fr);gap:36px;padding:32px;overflow-y:auto}
+.da-cover{align-self:start;position:sticky;top:0}
+.da-cover img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border:1px solid var(--garis)}
+.da-meta{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;font-size:14px;letter-spacing:.5px}
+.da-meta b{color:var(--merah);font-weight:600}
+.da-meta span{opacity:.8}
+.da-meta em{font-style:normal;font-size:11px;letter-spacing:.14em;text-transform:uppercase;border:1px solid var(--garis);padding:2px 8px;opacity:.85}
+.da-teks h3{
+  font-family:'Playfair Display',serif;font-weight:700;
+  font-size:clamp(30px,4vw,54px);line-height:1.02;letter-spacing:-1px;margin:10px 0 16px;padding-bottom:.08em;
+  background:var(--perak);-webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+}
+.da-makna{line-height:1.7;font-size:15px;max-width:60ch}
+.detail-album .lagu{list-style:none;margin-top:18px;max-width:60ch}
+.da-aksi{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.da-aksi .tombol{margin-top:0}
+
+.da-nav{
+  flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:10px 16px;border-top:1px solid var(--garis);font-size:13px;
+}
+.da-nav button{
+  background:none;border:1px solid transparent;color:var(--putih);font:inherit;cursor:pointer;padding:8px 12px;
+  transition:border-color .25s ease,background .25s ease;
+}
+.da-nav button:hover,.da-nav button:focus-visible{border-color:var(--putih);background:rgba(241,238,233,.08)}
+.da-nav span{opacity:.7;font-variant-numeric:tabular-nums}
+
+/* daftar lagu pilihan (dipakai di jendela detail) */
+.lagu li{padding:12px 0;border-top:1px dashed var(--garis)}
+.lagu a{font-family:'Playfair Display',serif;font-weight:600;font-size:20px;text-decoration:none;border-bottom:1px solid transparent}
+.lagu a::after{content:" ↗";font-family:'Archivo',sans-serif;font-size:13px;opacity:.7}
+.lagu a:hover,.lagu a:focus-visible{border-bottom-color:var(--putih)}
+.lagu p{font-size:14px;line-height:1.6;opacity:.85;margin-top:4px}
+
+/* ===== RESPONSIF ===== */
+@media (max-width:1180px){
+  .rak{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:860px){
+  .rak{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .artis{padding-top:40px}
+  .da-isi{grid-template-columns:1fr;gap:20px;padding:20px}
+  .da-cover{position:static;max-width:260px}
+}
+@media (max-width:480px){
+  .sampul .cap b{font-size:16px}
+  .sampul .lihat{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .detail-album[open]{animation:none}
+}

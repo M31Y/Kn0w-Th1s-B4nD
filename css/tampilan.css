@@ -1,0 +1,117 @@
+/* ==========================================================
+   tampilan.css — dasar yang dipakai SEMUA halaman
+   (variabel, latar, menu kiri, judul)
+   File lain: komponen.css (bagian yang dipakai bersama),
+   beranda.css, musik.css, biografi.css, lagu.css
+   ========================================================== */
+
+/* ===== VARIABEL (ubah di sini untuk warna & ukuran global) ===== */
+:root{
+  --pad: 24px;       /* jarak tepi halaman & antar kolom */
+  --kiri: 216px;     /* lebar kolom menu */
+  --kanan: 216px;    /* lebar kolom info (hanya halaman utama) */
+  --putih: #f1eee9;
+  --perak: linear-gradient(180deg,#f4f1ec 0%,#a39b91 100%);
+  --merah: #c4343a;
+  --garis: rgba(241,238,233,.28);
+  --menu-top: 148px; /* posisi menu dari atas, sejajar sama isi konten */
+}
+
+/* ===== DASAR ===== */
+*{margin:0;padding:0;box-sizing:border-box}
+html{background:#07090b;scroll-behavior:auto}
+body{
+  position:relative;
+  min-height:100vh;
+  color:var(--putih);
+  font-family:'Archivo',Arial,sans-serif;
+  display:grid;
+  grid-template-columns:var(--kiri) minmax(0,1fr);   /* menu | konten */
+  column-gap:var(--pad);
+  padding:var(--pad);
+}
+
+/* latar gradasi abu-biru: OPSIONAL, aktifkan dengan <body class="latar-gradasi"> */
+body.latar-gradasi::before{
+  content:"";position:fixed;inset:0;z-index:-2;
+  background:
+    radial-gradient(ellipse 60% 45% at 78% 18%,rgba(205,215,222,.55),transparent 70%),
+    radial-gradient(ellipse 45% 60% at 18% 70%,rgba(98,115,126,.55),transparent 72%),
+    radial-gradient(ellipse 40% 55% at 50% 55%,#020304f2,transparent 75%),
+    linear-gradient(180deg,#46545d 0%,#222b31 55%,#0c1013 100%);
+  background-size:cover;background-position:center;
+}
+/* efek grain (butiran) */
+body::after{
+  content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+  opacity:.16;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='260'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+a{color:inherit}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--putih);outline-offset:3px}
+
+/* ===== MENU KIRI ===== */
+.menu{
+  grid-column:1;
+  position:sticky;top:var(--pad);align-self:start;
+  margin-top:calc(var(--menu-top) - var(--pad));
+  display:flex;flex-direction:column;
+}
+.item{
+  position:relative;display:block;
+  height:104px;padding:14px 12px 0;
+  color:var(--putih);text-decoration:none;
+}
+.item small{display:block;font-size:12px;font-weight:500;letter-spacing:.5px;opacity:.9}
+.item span{
+  display:inline-block;margin-top:2px;
+  font-family:'Playfair Display',serif;font-weight:700;
+  font-size:62px;line-height:.95;letter-spacing:-2px;
+  transform:scaleX(.6);transform-origin:left top;white-space:nowrap;
+  background:var(--perak);-webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+}
+.item i{position:absolute;right:12px;bottom:12px;color:var(--merah);font-style:normal;font-size:18px}
+
+/* menu disorot saat kursor di atasnya, atau saat jadi halaman aktif (.aktif) */
+.item:hover,
+.item:focus-visible,
+.item.aktif{background:var(--putih);color:#0a0a0a}
+.item:hover span,
+.item:focus-visible span,
+.item.aktif span{background:none;-webkit-text-fill-color:#0a0a0a;color:#0a0a0a}
+
+/* ===== KONTEN & JUDUL ===== */
+main{grid-column:2;min-width:0;padding-block:8px var(--pad)}
+h1{
+  font-family:'Playfair Display',serif;font-weight:700;
+  font-size:84px;line-height:1;letter-spacing:-2px;
+  width:calc(100% / .62);transform:scaleX(.62);transform-origin:left top;
+  height:calc(84px + 8px);margin-bottom:var(--pad);
+  background:var(--perak);-webkit-background-clip:text;background-clip:text;
+  color:transparent;-webkit-text-fill-color:transparent;
+}
+.grup{
+  font-family:'Playfair Display',serif;font-weight:600;font-size:30px;
+  margin:48px 0 16px;padding-bottom:10px;border-bottom:1px solid var(--garis);
+}
+h1 + .grup{margin-top:8px}
+
+/* ===== RESPONSIF ===== */
+@media (max-width:1100px){
+  :root{--kiri:176px;--kanan:176px;--menu-top:132px}
+  .item{height:88px}
+  .item span{font-size:50px}
+  h1{font-size:68px;height:76px}
+}
+@media (max-width:860px){
+  body{grid-template-columns:minmax(0,1fr);row-gap:var(--pad)}
+  .menu,main{grid-column:1;position:static}
+  .menu{flex-direction:row;flex-wrap:wrap;margin-top:0}
+  .item{flex:0 0 50%;height:84px}
+  .item span{font-size:48px}
+  main{padding-block:0}
+  h1{font-size:60px;height:68px}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}

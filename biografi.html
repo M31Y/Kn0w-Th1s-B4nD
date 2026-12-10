@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Biografi — KnwBand</title>
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Playfair+Display:wght@600;700&family=UnifrakturCook:wght@700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tampilan.css">
+  <link rel="stylesheet" href="css/komponen.css">
+  <link rel="stylesheet" href="css/biografi.css">
+  <link rel="stylesheet" href="css/lagu.css">
+</head>
+<body id="atas">
+
+  <!-- garis progres baca di paling atas -->
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- kolom kiri: menu utama + daftar isi biografi -->
+  <div class="rail">
+    <nav class="menu" aria-label="Menu utama">
+      <a href="mainmenu.html#home" class="item"><small>INDX.01</small><span>HOME</span><i>↘</i></a>
+      <a href="mainmenu.html#bands" class="item aktif" aria-current="page"><small>INDX.02</small><span>B4NDS</span><i>↘</i></a>
+      <a href="mainmenu.html#videos" class="item"><small>INDX.03</small><span>VIDEO5</span><i>↘</i></a>
+      <a href="musik.html" class="item"><small>INDX.04</small><span>MU5IC</span><i>↘</i></a>
+    </nav>
+
+    <nav class="toc" aria-label="Daftar isi">
+      <p class="toc-judul">Biografi</p>
+      <a href="#biografi-linkin-park"><b>01</b><span>Linkin Park</span></a><a href="#biografi-bring-me-the-horizon"><b>02</b><span>Bring Me The Horizon</span></a><a href="#biografi-avenged-sevenfold"><b>03</b><span>Avenged Sevenfold</span></a>
+    </nav>
+  </div>
+
+  <main>
+    <h1>BIOGRAFI</h1>
+
+    <p class="intro">Tiga band yang paling sering saya putar, dari awal mereka bermain musik sampai kabar terbaru di akhir 2026. <a class="balik" href="mainmenu.html#bands">← Kembali ke daftar band</a></p>
+
+    <section class="bio" id="biografi-linkin-park" aria-labelledby="h-biografi-linkin-park">
+      <header class="bio-head reveal">
+        <p class="eyebrow"><span>01</span> Biografi</p>
+        <h2 id="h-biografi-linkin-park">Linkin Park</h2>
+        <p class="lead">Linkin Park lahir dari tiga teman SMA di Agoura Hills dan tumbuh menjadi salah satu band rock paling berpengaruh abad ke-21. Perpaduan rock, hip hop, dan elektronik membuat lagu-lagunya terasa personal: tentang tekanan, kehilangan, dan usaha untuk bangkit.</p>
+        <div class="lagu-kartu reveal" data-lagu>
+          <img class="lg-cover" src="img/album/linkin-park/minutes-to-midnight.jpg" alt="Sampul album Minutes to Midnight">
+          <div class="lg-info">
+            <p class="label">Lagu pilihan</p>
+            <h3 class="lg-judul">Shadow of the Day (Alternate Version)</h3>
+            <p class="lg-meta">Linkin Park · Minutes to Midnight</p>
+            <div class="lg-kontrol">
+              <button class="lg-play" type="button" aria-label="Putar lagu"><svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="ic-jeda" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+              <input class="lg-seek" type="range" min="0" max="1000" value="0" aria-label="Posisi lagu">
+              <span class="lg-waktu"><span class="lg-now">0:00</span> / <span class="lg-tot">4:49</span></span>
+              <span class="lg-eq" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+              <input class="lg-vol" type="range" min="0" max="100" value="80" aria-label="Volume">
+            </div>
+            <p class="lg-error">File lagu tidak ditemukan. Cek folder audio/ dan nama filenya.</p>
+          </div>
+          <audio preload="metadata" src="audio/linkin-park-shadow-of-the-day.mp3"></audio>
+        </div>
+        <dl class="fakta"><div><dt>Asal</dt><dd>Agoura Hills, California, AS</dd></div><div><dt>Dibentuk</dt><dd>1996</dd></div><div><dt>Genre</dt><dd>Nu metal, alternative rock, rap rock</dd></div><div><dt>Status</dt><dd>Aktif, From Zero World Tour</dd></div></dl>
+      </header>
+
+      <div class="bio-grid">
+        <div class="bio-main">
+          <h3 class="label">Perjalanan karier</h3>
+          <ol class="timeline">
+            <li class="tl reveal">
+              <time>1996</time>
+              <div><h4>Dari bangku SMA</h4><p>Rob Bourdon, Brad Delson, dan Mike Shinoda membentuk band saat masih sekolah di Agoura Hills. Joe Hahn (DJ) dan Dave “Phoenix” Farrell (bas) menyusul, dengan Mark Wakefield sebagai vokalis awal. Mereka memakai nama Xero lalu Hybrid Theory, dan mengirim demo ke banyak label tetapi terus ditolak.</p></div>
+            </li>
+            <li class="tl reveal">
+              <time>1999</time>
+              <div><h4>Chester datang, nama berganti</h4><p>Setelah Wakefield keluar, Chester Bennington dari Arizona bergabung pada 1999. Teriakannya yang tajam berpadu dengan rap dan melodi Mike, dan duet inilah yang kelak jadi ciri khas band. Karena nama Hybrid Theory sudah dipakai band lain, mereka berganti menjadi Linkin Park (terinspirasi Lincoln Park di Santa Monica) dan menandatangani kontrak dengan Warner Bros. Records.</p></div>
+            </li>
+            <li class="tl reveal">
+              <time>2000</time>
+              <div><h4>Hybrid Theory</h4><p>Album debut dirilis 24 Oktober 2000 dengan lagu “One Step Closer”, “Crawling”, “Papercut”, dan “In the End”. Album ini menjadi salah satu debut terlaris abad ini dan bersertifikat Diamond dari RIAA. “Crawling” memenangi Grammy untuk Best Hard Rock Performance pada 2002.</p>
+                <div class="tl-cover"><a href="musik.html#linkin-park-hybrid-theory" title="Hybrid Theory (2000)"><img loading="lazy" src="img/album/linkin-park/hybrid-theory.jpg" alt="Sampul Hybrid Theory"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2003</time>
+              <div><h4>Meteora dan kolaborasi</h4><p>Meteora (Maret 2003) melanjutkan formula yang sama lewat “Somewhere I Belong”, “Faint”, dan “Numb”. Setahun kemudian lahir Collision Course, proyek kolaborasi dengan Jay-Z yang mempertemukan rock dan hip hop.</p>
+                <div class="tl-cover"><a href="musik.html#linkin-park-meteora" title="Meteora (2003)"><img loading="lazy" src="img/album/linkin-park/meteora.jpg" alt="Sampul Meteora"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2007</time>
+              <div><h4>Berani berubah arah</h4><p>Minutes to Midnight (2007, produser Rick Rubin) meninggalkan formula lama dan melahirkan “What I’ve Done”. Tiga tahun kemudian A Thousand Suns (2010) tampil jauh lebih eksperimental, dengan tema perang dan perdamaian yang dikemas elektronik.</p>
+                <div class="tl-cover"><a href="musik.html#linkin-park-minutes-to-midnight" title="Minutes to Midnight (2007)"><img loading="lazy" src="img/album/linkin-park/minutes-to-midnight.jpg" alt="Sampul Minutes to Midnight"></a><a href="musik.html#linkin-park-a-thousand-suns" title="A Thousand Suns (2010)"><img loading="lazy" src="img/album/linkin-park/a-thousand-suns.jpg" alt="Sampul A Thousand Suns"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2012</time>
+              <div><h4>Living Things dan The Hunting Party</h4><p>Living Things (2012) menggabungkan rock dan elektronik secara lebih ringkas. The Hunting Party (2014) kemudian kembali keras dan berbasis gitar, seolah mengingatkan asal-usul band.</p>
+                <div class="tl-cover"><a href="musik.html#linkin-park-living-things" title="Living Things (2012)"><img loading="lazy" src="img/album/linkin-park/living-things.jpg" alt="Sampul Living Things"></a><a href="musik.html#linkin-park-the-hunting-party" title="The Hunting Party (2014)"><img loading="lazy" src="img/album/linkin-park/the-hunting-party.jpg" alt="Sampul The Hunting Party"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2017</time>
+              <div><h4>One More Light dan kehilangan</h4><p>One More Light dirilis pada Mei 2017 dengan nuansa pop yang lebih lembut. Pada 20 Juli 2017 Chester Bennington meninggal dunia. Ia pernah terbuka soal perjuangannya melawan depresi dan kecanduan. Band berhenti tur dan memasuki masa hening yang panjang.</p>
+                <div class="tl-cover"><a href="musik.html#linkin-park-one-more-light" title="One More Light (2017)"><img loading="lazy" src="img/album/linkin-park/one-more-light.jpg" alt="Sampul One More Light"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2018</time>
+              <div><h4>Masa hening dan mengenang</h4><p>Mike Shinoda merilis album solo Post Traumatic (2018). Lalu muncul edisi ulang tahun ke-20 Hybrid Theory (2020) dan lagu lama “Lost” (2023) yang berasal dari masa Meteora, sebagai cara band merawat warisan Chester bersama para penggemar.</p></div>
+            </li>
+            <li class="tl reveal">
+              <time>2024</time>
+              <div><h4>Kembali dengan formasi baru</h4><p>Pada 5 September 2024 band mengumumkan Emily Armstrong (Dead Sara) sebagai co-vokalis dan Colin Brittain sebagai drummer, bersama single “The Emptiness Machine”. Album From Zero menyusul pada 15 November 2024 dan debut di peringkat satu di 14 negara.</p>
+                <div class="tl-cover"><a href="musik.html#linkin-park-from-zero" title="From Zero (2024)"><img loading="lazy" src="img/album/linkin-park/from-zero.jpg" alt="Sampul From Zero"></a></div></div>
+            </li>
+            <li class="tl terkini reveal">
+              <time>2025–26</time>
+              <div><h4>From Zero World Tour</h4><p>From Zero Deluxe Edition dirilis Mei 2025 dengan tiga lagu baru. Tur terus berlanjut ke tahun 2026: Australia pada Maret (pertama sejak 2013) dan stadion-stadion Eropa pada Mei–Juni. Dokumenter “Linkin Park: Unshatter” tayang perdana pada 24 September 2026, dan band dilaporkan kembali masuk studio untuk musik baru.</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="bio-side" aria-label="Info singkat Linkin Park">
+          <div class="kartu reveal">
+            <h3 class="label">Formasi saat ini</h3>
+            <ul class="anggota"><li><b>Mike Shinoda</b><span>Vokal, rap, gitar, keyboard</span></li><li><b>Emily Armstrong</b><span>Vokal</span></li><li><b>Dave “Phoenix” Farrell</b><span>Bas</span></li><li><b>Joe Hahn</b><span>DJ / turntable</span></li><li><b>Colin Brittain</b><span>Drum</span></li></ul>
+            <p class="kenang">Chester Bennington (1976–2017), vokalis utama 1999–2017</p>
+          </div>
+          <div class="kartu reveal">
+            <h3 class="label">Diskografi</h3>
+            <ul class="sampul-mini"><li><a href="musik.html#linkin-park-hybrid-theory" title="Hybrid Theory (2000)"><span class="gbr"><img loading="lazy" src="img/album/linkin-park/hybrid-theory.jpg" alt="Sampul Hybrid Theory"></span><i>2000</i></a></li><li><a href="musik.html#linkin-park-meteora" title="Meteora (2003)"><span class="gbr"><img loading="lazy" src="img/album/linkin-park/meteora.jpg" alt="Sampul Meteora"></span><i>2003</i></a></li><li><a href="musik.html#linkin-park-minutes-to-midnight" title="Minutes to Midnight (2007)"><span class="gbr"><img loading="lazy" src="img/album/linkin-park/minutes-to-midnight.jpg" alt="Sampul Minutes to Midnight"></span><i>2007</i></a></li><li><a href="musik.html#linkin-park-a-thousand-suns" title="A Thousand Suns (2010)"><span class="gbr"><img loading="lazy" src="img/album/linkin-park/a-thousand-suns.jpg" alt="Sampul A Thousand Suns"></span><i>2010</i></a></li><li><a href="musik.html#linkin-park-living-things" title="Living Things (2012)"><span class="gbr"><img loading="lazy" src="img/album/linkin-park/living-things.jpg" alt="Sampul Living Things"></span><i>2012</i></a></li><li><a href="musik.html#linkin-park-the-hunting-party" title="The Hunting Party (2014)"><span class="gbr"><img loading="lazy" src="img/album/linkin-park/the-hunting-party.jpg" alt="Sampul The Hunting Party"></span><i>2014</i></a></li><li><a href="musik.html#linkin-park-one-more-light" title="One More Light (2017)"><span class="gbr"><img loading="lazy" src="img/album/linkin-park/one-more-light.jpg" alt="Sampul One More Light"></span><i>2017</i></a></li><li><a href="musik.html#linkin-park-from-zero" title="From Zero (2024)"><span class="gbr"><img loading="lazy" src="img/album/linkin-park/from-zero.jpg" alt="Sampul From Zero"></span><i>2024</i></a></li></ul>
+          </div>
+          <div class="kartu sorot reveal">
+            <h3 class="label">Kabar terbaru</h3>
+            <p>Tur From Zero masih berjalan sampai 2026, dokumenter Unshatter tayang pada September 2026, dan musik baru dikabarkan sedang digarap.</p>
+          </div>
+        </aside>
+      </div>
+
+      <footer class="bio-foot">
+        <a class="tombol" href="musik.html#artis-linkin-park"><span>Lihat semua album</span><span class="panah" aria-hidden="true">↗</span></a>
+        <a class="tombol" href="https://music.youtube.com/search?q=Linkin+Park" target="_blank" rel="noopener"><span>Dengarkan di YT Music</span><span class="panah" aria-hidden="true">↗</span></a>
+        <a class="tombol ghost" href="#biografi-bring-me-the-horizon"><span>Berikutnya: Bring Me The Horizon</span><span class="panah" aria-hidden="true">→</span></a>
+        <a class="tombol ghost" href="#atas"><span>Ke atas</span><span class="panah" aria-hidden="true">↑</span></a>
+      </footer>
+    </section>
+    <section class="bio" id="biografi-bring-me-the-horizon" aria-labelledby="h-biografi-bring-me-the-horizon">
+      <header class="bio-head reveal">
+        <p class="eyebrow"><span>02</span> Biografi</p>
+        <h2 id="h-biografi-bring-me-the-horizon">Bring Me The Horizon</h2>
+        <p class="lead">Dari panggung kecil di Sheffield, Bring Me The Horizon berkembang dari deathcore yang mentah menjadi band rock alternatif dan elektronik yang tampil di arena dunia. Hampir setiap album mereka adalah era baru, dengan lirik Oli Sykes tentang kecanduan, depresi, kecemasan, dan cinta.</p>
+        <div class="lagu-kartu reveal" data-lagu>
+          <img class="lg-cover" src="img/album/bring-me-the-horizon/count-your-blessings.jpg" alt="Sampul album Count Your Blessings">
+          <div class="lg-info">
+            <p class="label">Lagu pilihan</p>
+            <h3 class="lg-judul">Fifteen Fathoms, Counting (2026 Repented)</h3>
+            <p class="lg-meta">Bring Me The Horizon · Count Your Blessings</p>
+            <div class="lg-kontrol">
+              <button class="lg-play" type="button" aria-label="Putar lagu"><svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="ic-jeda" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+              <input class="lg-seek" type="range" min="0" max="1000" value="0" aria-label="Posisi lagu">
+              <span class="lg-waktu"><span class="lg-now">0:00</span> / <span class="lg-tot">1:55</span></span>
+              <span class="lg-eq" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+              <input class="lg-vol" type="range" min="0" max="100" value="80" aria-label="Volume">
+            </div>
+            <p class="lg-error">File lagu tidak ditemukan. Cek folder audio/ dan nama filenya.</p>
+          </div>
+          <audio preload="metadata" src="audio/bring-me-the-horizon-fifteen-fathoms-counting.mp3"></audio>
+        </div>
+        <dl class="fakta"><div><dt>Asal</dt><dd>Sheffield, Inggris</dd></div><div><dt>Dibentuk</dt><dd>2004</dd></div><div><dt>Genre</dt><dd>Deathcore → alternative rock, elektronik</dd></div><div><dt>Status</dt><dd>Aktif, Post Human: NeX GEn era</dd></div></dl>
+      </header>
+
+      <div class="bio-grid">
+        <div class="bio-main">
+          <h3 class="label">Perjalanan karier</h3>
+          <ol class="timeline">
+            <li class="tl reveal">
+              <time>2004</time>
+              <div><h4>Lahir di Sheffield</h4><p>Oli Sykes, Lee Malia, Matt Kean, Curtis Ward, dan Matt Nicholls membentuk band di Sheffield. Nama band diambil dari dialog di film Pirates of the Caribbean. Mereka merilis EP This Is What the Edge of Your Seat Was Made For dan mulai dikenal di skena underground Inggris.</p></div>
+            </li>
+            <li class="tl reveal">
+              <time>2006</time>
+              <div><h4>Count Your Blessings</h4><p>Album debut membawa deathcore yang mentah dan brutal, lengkap dengan citra yang kontroversial. Dari sinilah band mulai punya basis penggemar yang setia, sekaligus kritik dari banyak pihak.</p>
+                <div class="tl-cover"><a href="musik.html#bring-me-the-horizon-count-your-blessings" title="Count Your Blessings (2006)"><img loading="lazy" src="img/album/bring-me-the-horizon/count-your-blessings.jpg" alt="Sampul Count Your Blessings"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2008</time>
+              <div><h4>Suicide Season</h4><p>Album kedua terdengar lebih tajam dan lebih rapi. Curtis Ward keluar pada 2009 dan digantikan Jona Weinhofen. There Is a Hell... (2010) lalu hadir lebih gelap, dengan sentuhan orkestra dan elektronik yang mulai terasa.</p>
+                <div class="tl-cover"><a href="musik.html#bring-me-the-horizon-suicide-season" title="Suicide Season (2008)"><img loading="lazy" src="img/album/bring-me-the-horizon/suicide-season.jpg" alt="Sampul Suicide Season"></a><a href="musik.html#bring-me-the-horizon-there-is-a-hell" title="There Is a Hell… (2010)"><img loading="lazy" src="img/album/bring-me-the-horizon/there-is-a-hell.jpg" alt="Sampul There Is a Hell…"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2012</time>
+              <div><h4>Jordan Fish dan Sempiternal</h4><p>Jordan Fish bergabung sebagai keyboardis dan pemrogram elektronik. Sempiternal (April 2013) memuat “Shadow Moses” dan “Can You Feel My Heart”, dan membawa band ke arus utama dengan suara yang lebih luas tetapi tetap berat.</p>
+                <div class="tl-cover"><a href="musik.html#bring-me-the-horizon-sempiternal" title="Sempiternal (2013)"><img loading="lazy" src="img/album/bring-me-the-horizon/sempiternal.jpg" alt="Sampul Sempiternal"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2015</time>
+              <div><h4>That’s the Spirit</h4><p>Album ini memperlihatkan sisi rock alternatif yang melodius lewat “Throne”, “True Friends”, dan “Happy Song”. Dari sini band naik ke panggung festival besar dan arena dunia.</p>
+                <div class="tl-cover"><a href="musik.html#bring-me-the-horizon-thats-the-spirit" title="That&#x27;s the Spirit (2015)"><img loading="lazy" src="img/album/bring-me-the-horizon/thats-the-spirit.jpg" alt="Sampul That&#x27;s the Spirit"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2019</time>
+              <div><h4>amo</h4><p>amo (2019) berani memasukkan pop, elektronik, dan kolaborasi, dan banyak penggemar lama terkejut. Album ini justru membuat band diterima lebih luas dan mencapai peringkat satu di Inggris.</p>
+                <div class="tl-cover"><a href="musik.html#bring-me-the-horizon-amo" title="amo (2019)"><img loading="lazy" src="img/album/bring-me-the-horizon/amo.jpg" alt="Sampul amo"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2020</time>
+              <div><h4>Post Human: Survival Horror</h4><p>Dirilis di tengah pandemi, “Parasite Eve” dan “Teardrops” menjadi wajah era ini. Rilisan ini kembali ke suara yang lebih keras dan berbau horor, sekaligus membuka seri Post Human.</p>
+                <div class="tl-cover"><a href="musik.html#bring-me-the-horizon-post-human-survival-horror" title="POST HUMAN: SURVIVAL HORROR (2020)"><img loading="lazy" src="img/album/bring-me-the-horizon/post-human-survival-horror.jpg" alt="Sampul POST HUMAN: SURVIVAL HORROR"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2023–24</time>
+              <div><h4>Jadi berempat, NeX GEn</h4><p>Jordan Fish meninggalkan band pada 2023 sehingga formasinya menjadi empat orang. Post Human: NeX GEn (24 Mei 2024) hadir dengan suara yang lebih berat dan penuh warna, dan band membawanya lewat serangkaian tur bertajuk Ascension Program.</p>
+                <div class="tl-cover"><a href="musik.html#bring-me-the-horizon-post-human-nex-gen" title="POST HUMAN: NeX GEn (2024)"><img loading="lazy" src="img/album/bring-me-the-horizon/post-human-nex-gen.jpg" alt="Sampul POST HUMAN: NeX GEn"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2025</time>
+              <div><h4>Lo-files dan L.I.V.E.</h4><p>Pada 2025 band merilis Lo-files, kumpulan lagu lama yang diolah ulang oleh produser dari skena lo-fi. Oktober 2025 mereka mengumumkan film konser L.I.V.E. in São Paulo (Live Immersive Virtual Experiment).</p></div>
+            </li>
+            <li class="tl terkini reveal">
+              <time>2026</time>
+              <div><h4>20 tahun Count Your Blessings</h4><p>Film L.I.V.E. in São Paulo tayang di bioskop pada Maret 2026, disusul album live-nya pada 10 April. Untuk merayakan 20 tahun album debut, band merilis ulang Count Your Blessings | Repented pada 10 Juli 2026 beserta single “Dehumanized”, dua konser di Manchester, dan tur Amerika Utara The Third Ascension Program pada musim gugur.</p>
+                <div class="tl-cover"><a href="musik.html#bring-me-the-horizon-count-your-blessings" title="Count Your Blessings (2006)"><img loading="lazy" src="img/album/bring-me-the-horizon/count-your-blessings.jpg" alt="Sampul Count Your Blessings"></a></div></div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="bio-side" aria-label="Info singkat Bring Me The Horizon">
+          <div class="kartu reveal">
+            <h3 class="label">Formasi saat ini</h3>
+            <ul class="anggota"><li><b>Oli Sykes</b><span>Vokal</span></li><li><b>Lee Malia</b><span>Gitar</span></li><li><b>Matt Kean</b><span>Bas</span></li><li><b>Matt Nicholls</b><span>Drum</span></li></ul>
+            <p class="kenang">Pernah bersama: Jordan Fish (keyboard, 2012–2023), Curtis Ward, dan Jona Weinhofen (gitar)</p>
+          </div>
+          <div class="kartu reveal">
+            <h3 class="label">Diskografi</h3>
+            <ul class="sampul-mini"><li><a href="musik.html#bring-me-the-horizon-count-your-blessings" title="Count Your Blessings (2006)"><span class="gbr"><img loading="lazy" src="img/album/bring-me-the-horizon/count-your-blessings.jpg" alt="Sampul Count Your Blessings"></span><i>2006</i></a></li><li><a href="musik.html#bring-me-the-horizon-suicide-season" title="Suicide Season (2008)"><span class="gbr"><img loading="lazy" src="img/album/bring-me-the-horizon/suicide-season.jpg" alt="Sampul Suicide Season"></span><i>2008</i></a></li><li><a href="musik.html#bring-me-the-horizon-there-is-a-hell" title="There Is a Hell… (2010)"><span class="gbr"><img loading="lazy" src="img/album/bring-me-the-horizon/there-is-a-hell.jpg" alt="Sampul There Is a Hell…"></span><i>2010</i></a></li><li><a href="musik.html#bring-me-the-horizon-sempiternal" title="Sempiternal (2013)"><span class="gbr"><img loading="lazy" src="img/album/bring-me-the-horizon/sempiternal.jpg" alt="Sampul Sempiternal"></span><i>2013</i></a></li><li><a href="musik.html#bring-me-the-horizon-thats-the-spirit" title="That&#x27;s the Spirit (2015)"><span class="gbr"><img loading="lazy" src="img/album/bring-me-the-horizon/thats-the-spirit.jpg" alt="Sampul That&#x27;s the Spirit"></span><i>2015</i></a></li><li><a href="musik.html#bring-me-the-horizon-amo" title="amo (2019)"><span class="gbr"><img loading="lazy" src="img/album/bring-me-the-horizon/amo.jpg" alt="Sampul amo"></span><i>2019</i></a></li><li><a href="musik.html#bring-me-the-horizon-post-human-survival-horror" title="POST HUMAN: SURVIVAL HORROR (2020)"><span class="gbr"><img loading="lazy" src="img/album/bring-me-the-horizon/post-human-survival-horror.jpg" alt="Sampul POST HUMAN: SURVIVAL HORROR"></span><i>2020</i></a></li><li><a href="musik.html#bring-me-the-horizon-post-human-nex-gen" title="POST HUMAN: NeX GEn (2024)"><span class="gbr"><img loading="lazy" src="img/album/bring-me-the-horizon/post-human-nex-gen.jpg" alt="Sampul POST HUMAN: NeX GEn"></span><i>2024</i></a></li></ul>
+          </div>
+          <div class="kartu sorot reveal">
+            <h3 class="label">Kabar terbaru</h3>
+            <p>Album live L.I.V.E. in São Paulo (April 2026) dan rilis ulang Count Your Blessings | Repented (Juli 2026) menutup tahun perayaan 20 tahun band.</p>
+          </div>
+        </aside>
+      </div>
+
+      <footer class="bio-foot">
+        <a class="tombol" href="musik.html#artis-bring-me-the-horizon"><span>Lihat semua album</span><span class="panah" aria-hidden="true">↗</span></a>
+        <a class="tombol" href="https://music.youtube.com/search?q=Bring+Me+The+Horizon" target="_blank" rel="noopener"><span>Dengarkan di YT Music</span><span class="panah" aria-hidden="true">↗</span></a>
+        <a class="tombol ghost" href="#biografi-avenged-sevenfold"><span>Berikutnya: Avenged Sevenfold</span><span class="panah" aria-hidden="true">→</span></a>
+        <a class="tombol ghost" href="#atas"><span>Ke atas</span><span class="panah" aria-hidden="true">↑</span></a>
+      </footer>
+    </section>
+    <section class="bio" id="biografi-avenged-sevenfold" aria-labelledby="h-biografi-avenged-sevenfold">
+      <header class="bio-head reveal">
+        <p class="eyebrow"><span>03</span> Biografi</p>
+        <h2 id="h-biografi-avenged-sevenfold">Avenged Sevenfold</h2>
+        <p class="lead">Avenged Sevenfold dimulai sebagai band metalcore dari Huntington Beach dan bertransformasi menjadi band heavy metal teatrikal dengan solo gitar yang rumit. Kehilangan drummer The Rev pada 2009 menjadi titik balik yang membentuk album-album sesudahnya.</p>
+        <div class="lagu-kartu reveal" data-lagu>
+          <img class="lg-cover" src="img/album/avenged-sevenfold/life-is-but-a-dream.jpg" alt="Sampul album Life Is but a Dream…">
+          <div class="lg-info">
+            <p class="label">Lagu pilihan</p>
+            <h3 class="lg-judul">Cosmic</h3>
+            <p class="lg-meta">Avenged Sevenfold · Life Is but a Dream…</p>
+            <div class="lg-kontrol">
+              <button class="lg-play" type="button" aria-label="Putar lagu"><svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12-7.5z"/></svg><svg class="ic-jeda" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+              <input class="lg-seek" type="range" min="0" max="1000" value="0" aria-label="Posisi lagu">
+              <span class="lg-waktu"><span class="lg-now">0:00</span> / <span class="lg-tot">7:31</span></span>
+              <span class="lg-eq" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+              <input class="lg-vol" type="range" min="0" max="100" value="80" aria-label="Volume">
+            </div>
+            <p class="lg-error">File lagu tidak ditemukan. Cek folder audio/ dan nama filenya.</p>
+          </div>
+          <audio preload="metadata" src="audio/avenged-sevenfold-cosmic.mp3"></audio>
+        </div>
+        <dl class="fakta"><div><dt>Asal</dt><dd>Huntington Beach, California, AS</dd></div><div><dt>Dibentuk</dt><dd>1999</dd></div><div><dt>Genre</dt><dd>Metalcore → heavy metal, hard rock</dd></div><div><dt>Status</dt><dd>Aktif, tur dunia 2026</dd></div></dl>
+      </header>
+
+      <div class="bio-grid">
+        <div class="bio-main">
+          <h3 class="label">Perjalanan karier</h3>
+          <ol class="timeline">
+            <li class="tl reveal">
+              <time>1999</time>
+              <div><h4>Empat sahabat di Huntington Beach</h4><p>M. Shadows (Matt Sanders), Zacky Vengeance, The Rev (James Sullivan), dan kawan-kawan membentuk band di Huntington Beach. Nama Avenged Sevenfold diambil dari kisah Kain dan Habel dalam Kitab Kejadian. Synyster Gates dan Johnny Christ bergabung tak lama kemudian dan melengkapi formasi klasik band.</p></div>
+            </li>
+            <li class="tl reveal">
+              <time>2001</time>
+              <div><h4>Sounding the Seventh Trumpet</h4><p>Album debut (2001) dan Waking the Fallen (2003) membawa metalcore yang agresif dengan teriakan dan permainan gitar yang rapat. Nama mereka mulai menyebar di skena bawah tanah Amerika.</p>
+                <div class="tl-cover"><a href="musik.html#avenged-sevenfold-sounding-the-seventh-trumpet" title="Sounding the Seventh Trumpet (2001)"><img loading="lazy" src="img/album/avenged-sevenfold/sounding-the-seventh-trumpet.jpg" alt="Sampul Sounding the Seventh Trumpet"></a><a href="musik.html#avenged-sevenfold-waking-the-fallen" title="Waking the Fallen (2003)"><img loading="lazy" src="img/album/avenged-sevenfold/waking-the-fallen.jpg" alt="Sampul Waking the Fallen"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2005</time>
+              <div><h4>City of Evil</h4><p>Bersama Warner Bros., M. Shadows meninggalkan teriakan dan memilih bernyanyi melodik. Lagu seperti “Bat Country” membawa band ke MTV dan mengubah mereka menjadi band heavy metal yang megah dan dramatis.</p>
+                <div class="tl-cover"><a href="musik.html#avenged-sevenfold-city-of-evil" title="City of Evil (2005)"><img loading="lazy" src="img/album/avenged-sevenfold/city-of-evil.jpg" alt="Sampul City of Evil"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2007</time>
+              <div><h4>Avenged Sevenfold</h4><p>Album self-titled menonjolkan sisi teatrikal band, dengan orkestra dan aransemen yang lebih ambisius. Lagu seperti “Almost Easy”, “Critical Acclaim”, dan “Afterlife” menegaskan identitas baru mereka.</p>
+                <div class="tl-cover"><a href="musik.html#avenged-sevenfold-avenged-sevenfold" title="Avenged Sevenfold (2007)"><img loading="lazy" src="img/album/avenged-sevenfold/avenged-sevenfold.jpg" alt="Sampul Avenged Sevenfold"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2009</time>
+              <div><h4>Kehilangan The Rev</h4><p>Pada 28 Desember 2009 The Rev meninggal dunia. Band memutuskan lanjut dan merilis Nightmare (27 Juli 2010) dengan Mike Portnoy di drum. Album ini menjadi yang pertama mencapai peringkat satu Billboard 200 dan memuat “So Far Away” serta “Buried Alive”.</p>
+                <div class="tl-cover"><a href="musik.html#avenged-sevenfold-nightmare" title="Nightmare (2010)"><img loading="lazy" src="img/album/avenged-sevenfold/nightmare.jpg" alt="Sampul Nightmare"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2013</time>
+              <div><h4>Hail to the King</h4><p>Hail to the King (2013) kembali ke akar heavy metal klasik, dengan Arin Ilejay di drum. Brooks Wackerman kemudian bergabung pada 2015 dan menjadi drummer tetap sampai sekarang.</p>
+                <div class="tl-cover"><a href="musik.html#avenged-sevenfold-hail-to-the-king" title="Hail to the King (2013)"><img loading="lazy" src="img/album/avenged-sevenfold/hail-to-the-king.jpg" alt="Sampul Hail to the King"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2016</time>
+              <div><h4>The Stage</h4><p>Pada 28 Oktober 2016 band merilis The Stage secara mengejutkan, sebuah album konsep tentang kecerdasan buatan dan masa depan manusia. Album ini debut di peringkat empat Billboard 200.</p>
+                <div class="tl-cover"><a href="musik.html#avenged-sevenfold-the-stage" title="The Stage (2016)"><img loading="lazy" src="img/album/avenged-sevenfold/the-stage.jpg" alt="Sampul The Stage"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2023</time>
+              <div><h4>Life Is But a Dream…</h4><p>Album kedelapan (2 Juni 2023) tampil paling eksperimental dan filosofis, dengan struktur yang tidak lazim dan tema tentang makna hidup. Album ini memperlihatkan band yang berani mengambil risiko setelah puluhan tahun berkarya.</p>
+                <div class="tl-cover"><a href="musik.html#avenged-sevenfold-life-is-but-a-dream" title="Life Is but a Dream… (2023)"><img loading="lazy" src="img/album/avenged-sevenfold/life-is-but-a-dream.jpg" alt="Sampul Life Is but a Dream…"></a></div></div>
+            </li>
+            <li class="tl reveal">
+              <time>2025</time>
+              <div><h4>Gangguan suara dan “Magic”</h4><p>Pada September 2025 tur Amerika Latin ditunda karena cedera suara M. Shadows. Pada 6 Desember 2025 band merilis lagu “Magic”, yang pertama kali muncul di Call of Duty: Black Ops 7 dan menjadi rilisan independen pertama mereka.</p></div>
+            </li>
+            <li class="tl terkini reveal">
+              <time>2026</time>
+              <div><h4>STATICA dan tur dunia</h4><p>EP kejutan empat lagu berjudul STATICA dirilis pada 23 Juli 2026. Band lalu menjalani tur Amerika Utara bersama Good Charlotte (25 Juli–27 Agustus), dan Oktober 2026 mereka kembali ke Australia dan Selandia Baru setelah 12 tahun serta mengumumkan tur Asia yang mencakup Jakarta.</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <aside class="bio-side" aria-label="Info singkat Avenged Sevenfold">
+          <div class="kartu reveal">
+            <h3 class="label">Formasi saat ini</h3>
+            <ul class="anggota"><li><b>M. Shadows</b><span>Vokal</span></li><li><b>Synyster Gates</b><span>Gitar utama</span></li><li><b>Zacky Vengeance</b><span>Gitar ritme</span></li><li><b>Johnny Christ</b><span>Bas</span></li><li><b>Brooks Wackerman</b><span>Drum</span></li></ul>
+            <p class="kenang">The Rev (1981–2009), drummer dan vokalis pendukung</p>
+          </div>
+          <div class="kartu reveal">
+            <h3 class="label">Diskografi</h3>
+            <ul class="sampul-mini"><li><a href="musik.html#avenged-sevenfold-sounding-the-seventh-trumpet" title="Sounding the Seventh Trumpet (2001)"><span class="gbr"><img loading="lazy" src="img/album/avenged-sevenfold/sounding-the-seventh-trumpet.jpg" alt="Sampul Sounding the Seventh Trumpet"></span><i>2001</i></a></li><li><a href="musik.html#avenged-sevenfold-waking-the-fallen" title="Waking the Fallen (2003)"><span class="gbr"><img loading="lazy" src="img/album/avenged-sevenfold/waking-the-fallen.jpg" alt="Sampul Waking the Fallen"></span><i>2003</i></a></li><li><a href="musik.html#avenged-sevenfold-city-of-evil" title="City of Evil (2005)"><span class="gbr"><img loading="lazy" src="img/album/avenged-sevenfold/city-of-evil.jpg" alt="Sampul City of Evil"></span><i>2005</i></a></li><li><a href="musik.html#avenged-sevenfold-avenged-sevenfold" title="Avenged Sevenfold (2007)"><span class="gbr"><img loading="lazy" src="img/album/avenged-sevenfold/avenged-sevenfold.jpg" alt="Sampul Avenged Sevenfold"></span><i>2007</i></a></li><li><a href="musik.html#avenged-sevenfold-diamonds-in-the-rough" title="Diamonds in the Rough (2008)"><span class="gbr"><img loading="lazy" src="img/album/avenged-sevenfold/diamonds-in-the-rough.jpg" alt="Sampul Diamonds in the Rough"></span><i>2008</i></a></li><li><a href="musik.html#avenged-sevenfold-nightmare" title="Nightmare (2010)"><span class="gbr"><img loading="lazy" src="img/album/avenged-sevenfold/nightmare.jpg" alt="Sampul Nightmare"></span><i>2010</i></a></li><li><a href="musik.html#avenged-sevenfold-hail-to-the-king" title="Hail to the King (2013)"><span class="gbr"><img loading="lazy" src="img/album/avenged-sevenfold/hail-to-the-king.jpg" alt="Sampul Hail to the King"></span><i>2013</i></a></li><li><a href="musik.html#avenged-sevenfold-the-stage" title="The Stage (2016)"><span class="gbr"><img loading="lazy" src="img/album/avenged-sevenfold/the-stage.jpg" alt="Sampul The Stage"></span><i>2016</i></a></li><li><a href="musik.html#avenged-sevenfold-life-is-but-a-dream" title="Life Is but a Dream… (2023)"><span class="gbr"><img loading="lazy" src="img/album/avenged-sevenfold/life-is-but-a-dream.jpg" alt="Sampul Life Is but a Dream…"></span><i>2023</i></a></li></ul>
+          </div>
+          <div class="kartu sorot reveal">
+            <h3 class="label">Kabar terbaru</h3>
+            <p>EP STATICA (Juli 2026) dan tur dunia 2026 menunjukkan band yang masih aktif, sementara album studio kesembilan belum diumumkan.</p>
+          </div>
+        </aside>
+      </div>
+
+      <footer class="bio-foot">
+        <a class="tombol" href="musik.html#artis-avenged-sevenfold"><span>Lihat semua album</span><span class="panah" aria-hidden="true">↗</span></a>
+        <a class="tombol" href="https://music.youtube.com/search?q=Avenged+Sevenfold" target="_blank" rel="noopener"><span>Dengarkan di YT Music</span><span class="panah" aria-hidden="true">↗</span></a>
+        <a class="tombol ghost" href="#biografi-linkin-park"><span>Berikutnya: Linkin Park</span><span class="panah" aria-hidden="true">→</span></a>
+        <a class="tombol ghost" href="#atas"><span>Ke atas</span><span class="panah" aria-hidden="true">↑</span></a>
+      </footer>
+    </section>
+
+    <p class="catatan">Informasi disusun dari pemberitaan resmi dan media musik hingga Desember 2026. Tanggal dan formasi band bisa saja berubah.</p>
+  </main>
+
+  <script src="js/halaman.js"></script>
+  <script src="js/lagu.js"></script>
+</body>
+</html>

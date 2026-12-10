@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KnwBand</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Playfair+Display:wght@600;700&family=UnifrakturCook:wght@700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tampilan.css">
+  <link rel="stylesheet" href="css/komponen.css">
+  <link rel="stylesheet" href="css/beranda.css">
+  <link rel="stylesheet" href="css/latar-video.css">
+</head>
+<body>
+
+  <!-- video latar (hanya tampil di HOME): bisu, berulang, dan tidak bisa diklik -->
+  <div class="bg-video-wrap" aria-hidden="true">
+    <video class="bg-video" id="bg-video" autoplay muted loop playsinline preload="auto"
+           disablepictureinpicture disableremoteplayback tabindex="-1">
+      <source src="video/glitch-background.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <nav class="menu" aria-label="Menu utama">
+    <a href="#home"   class="item" id="m-home"><small>INDX.01</small><span>HOME</span><i>↘</i></a>
+    <a href="#bands"  class="item" id="m-bands"><small>INDX.02</small><span>B4NDS</span><i>↘</i></a>
+    <a href="#videos" class="item" id="m-videos"><small>INDX.03</small><span>VIDEO5</span><i>↘</i></a>
+    <a href="musik.html" class="item" id="m-music"><small>INDX.04</small><span>MU5IC</span><i>↘</i></a>
+  </nav>
+
+  <main>
+
+    <section class="page" id="home">
+      <svg class="sigil" viewBox="0 0 1000 1000" role="img" aria-label="Logo tanda tangan EMb">
+        <defs>
+          <linearGradient id="perak" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0"   stop-color="#f4f1ec"/>
+            <stop offset=".5"  stop-color="#8f877e"/>
+            <stop offset="1"   stop-color="#e6e2dc"/>
+          </linearGradient>
+        </defs>
+        <path d="M477.7,237.2 L467.9,234.4 L450.2,246.4 L442.4,255.6 L443.8,266.9 L457.3,274.0 L472.1,264.1 L482.7,251.4 L482.0,242.2Z M795.6,255.6 L782.2,250.6 L736.3,267.6 L673.4,284.6 L584.4,301.5 L531.4,307.2 L498.2,68.4 L483.4,53.6 L465.7,55.7 L451.6,64.9 L414.9,110.1 L323.1,246.4 L254.5,327.6 L252.4,337.5 L258.8,346.7 L269.4,348.1 L417.7,341.1 L515.9,330.5 L518.7,333.3 L527.2,394.0 L409.9,460.4 L313.9,521.2 L256.7,547.3 L251.0,553.7 L250.3,563.6 L256.7,570.6 L268.7,572.8 L371.8,558.6 L549.1,545.9 L554.7,559.3 L574.5,673.1 L569.6,677.3 L331.5,769.1 L224.9,820.0 L94.2,895.6 L63.1,927.4 L61.7,941.5 L66.6,945.7 L79.4,945.0 L106.9,915.3 L130.2,899.1 L294.1,807.3 L406.4,759.2 L577.3,695.0 L580.2,699.9 L617.6,874.4 L621.8,883.6 L627.5,883.6 L628.9,876.5 L606.3,784.0 L589.4,690.0 L868.4,584.8 L901.6,569.2 L931.2,550.2 L939.7,540.3 L939.0,526.8 L931.2,521.2 L855.7,529.0 L559.7,522.6 L544.1,411.0 L612.0,373.6 L741.9,313.5 L794.9,272.5 L797.7,266.9Z M583.7,668.1 L563.9,553.0 L565.3,545.9 L696.7,545.9 L878.3,552.3 L847.9,568.5 L600.7,665.3 L585.8,670.2Z M531.4,420.9 L547.0,515.5 L544.9,525.4 L508.1,525.4 L342.1,539.6 L332.2,538.1 L433.2,471.7 L527.2,419.5Z M725.7,294.4 L698.1,310.7 L609.8,351.0 L545.6,386.3 L539.9,383.4 L533.6,331.9 L537.1,327.6 L622.6,315.6Z M472.8,80.4 L504.6,240.1 L513.8,309.3 L427.6,318.5 L300.4,320.6 L298.3,317.0 L340.7,258.4 L427.6,126.3 L454.4,93.8Z" fill="url(#perak)" fill-rule="evenodd" stroke="none"/>
+      </svg>
+    </section>
+
+    <section class="page" id="bands">
+      <h1>BANDS</h1>
+
+      <article class="band">
+        <h2><a class="band-link" href="biografi.html#biografi-linkin-park">Linkin Park</a></h2>
+        <p class="meta">Agoura Hills, California · dibentuk 1996 · nu metal / alternative rock</p>
+        <p>Band yang memadukan rock, hip hop, dan elektronik. Duet vokal Chester Bennington dan Mike Shinoda membuat lagu-lagunya terasa sangat personal: tentang tekanan, rasa kehilangan, dan berusaha bangkit. Setelah Chester berpulang pada 2017, band kembali pada 2024 lewat album <i>From Zero</i> dengan formasi vokal baru.</p>
+        <a class="tombol" href="biografi.html#biografi-linkin-park"><span>Biografi</span><span class="panah" aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="band">
+        <h2><a class="band-link" href="biografi.html#biografi-bring-me-the-horizon">Bring Me The Horizon</a></h2>
+        <p class="meta">Sheffield, Inggris · dibentuk 2004 · deathcore → alternative rock / elektronik</p>
+        <p>Dimulai dari deathcore yang mentah, lalu terus berubah gaya di tiap era. Oli Sykes banyak menulis tentang kecanduan, depresi, kecemasan, dan cinta. Perubahan suaranya dari <i>Count Your Blessings</i> sampai <i>POST HUMAN</i> adalah bagian dari ceritanya.</p>
+        <a class="tombol" href="biografi.html#biografi-bring-me-the-horizon"><span>Biografi</span><span class="panah" aria-hidden="true">↗</span></a>
+      </article>
+
+      <article class="band">
+        <h2><a class="band-link" href="biografi.html#biografi-avenged-sevenfold">Avenged Sevenfold</a></h2>
+        <p class="meta">Huntington Beach, California · dibentuk 1999 · metalcore → heavy metal / hard rock</p>
+        <p>Nama band diambil dari kisah Kain dan Habel di Alkitab. Awalnya metalcore, lalu berkembang menjadi heavy metal teatrikal dengan solo gitar yang rumit. Kematian drummer The Rev pada 2009 sangat membentuk album-album sesudahnya.</p>
+        <a class="tombol" href="biografi.html#biografi-avenged-sevenfold"><span>Biografi</span><span class="panah" aria-hidden="true">↗</span></a>
+      </article>
+    </section>
+
+    <section class="page" id="videos">
+      <h1>VIDEO5</h1>
+
+      <div class="vid-list">
+      <a class="vid" href="https://www.youtube.com/watch?v=kXYiU_JCYtU" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Linkin Park</small><strong>Numb</strong><em>Meteora · 2003</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/watch?v=eVTXPUF4Oz4" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Linkin Park</small><strong>In the End</strong><em>Hybrid Theory · 2000</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/watch?v=8sgycukafqQ" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Linkin Park</small><strong>What I've Done</strong><em>Minutes to Midnight · 2007</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/watch?v=SRXH9AbT280" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Linkin Park</small><strong>The Emptiness Machine</strong><em>From Zero · 2024</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/watch?v=QJO3ROT-A4E" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Bring Me The Horizon</small><strong>Can You Feel My Heart</strong><em>Sempiternal · 2013</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/results?search_query=Bring+Me+The+Horizon+Drown+official+video" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Bring Me The Horizon</small><strong>Drown</strong><em>That's the Spirit · 2015</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/results?search_query=Bring+Me+The+Horizon+Throne+official+video" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Bring Me The Horizon</small><strong>Throne</strong><em>That's the Spirit · 2015</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/results?search_query=Bring+Me+The+Horizon+Parasite+Eve+official+video" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Bring Me The Horizon</small><strong>Parasite Eve</strong><em>POST HUMAN: SURVIVAL HORROR · 2020</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/results?search_query=Avenged+Sevenfold+Bat+Country+official+music+video" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Avenged Sevenfold</small><strong>Bat Country</strong><em>City of Evil · 2005</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/results?search_query=Avenged+Sevenfold+So+Far+Away+official+music+video" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Avenged Sevenfold</small><strong>So Far Away</strong><em>Nightmare · 2010</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/watch?v=94bGzWyHbu0" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Avenged Sevenfold</small><strong>Nightmare</strong><em>Nightmare · 2010</em></div>
+        </div>
+      </a>
+      <a class="vid" href="https://www.youtube.com/results?search_query=Avenged+Sevenfold+Hail+to+the+King+official+music+video" target="_blank" rel="noopener">
+        <div class="vid-thumb"><span class="vid-play">▶</span>
+          <div class="vid-cap"><small>Avenged Sevenfold</small><strong>Hail to the King</strong><em>Hail to the King · 2013</em></div>
+        </div>
+      </a>
+      </div>
+    </section>
+
+  </main>
+
+  <aside class="info">
+    <div class="logo">DYING TO LIVE / LIVING TO DIE</div>
+    <div class="barcode" aria-hidden="true"></div>
+    <p>LEWAT DARI SITUS INI, SAYA INGIN MEMPERKENALKAN KE KALIAN MENGENAI 3 ARTIS BAND TERBAIK DALAM HIDUP SAYA YAITU, LINKIN PARK, BRING ME THE HORIZON, & AVENGED SEVENFOLD. DARI MAKNA TIAP ALBUM SAMPAI MAKNA TIAP LAGUNYA.</p>
+    <div class="wordmark">EMb</div>
+  </aside>
+
+  <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Pemutar video" aria-hidden="true">
+    <div class="lb-count" id="lb-count"></div>
+    <button class="lb-close" id="lb-close" type="button" aria-label="Tutup pemutar">✕</button>
+    <button class="lb-nav lb-prev" id="lb-prev" type="button" aria-label="Video sebelumnya">←</button>
+    <button class="lb-nav lb-next" id="lb-next" type="button" aria-label="Video berikutnya">→</button>
+    <div class="lb-stage" id="lb-stage">
+      <div class="lb-frame" id="lb-frame"></div>
+      <p class="lb-title" id="lb-title"></p>
+    </div>
+    <div class="lb-strip" id="lb-strip"></div>
+  </div>
+
+  <script src="js/video.js"></script>
+  <script src="js/latar-video.js"></script>
+
+</body>
+</html>

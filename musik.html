@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Album — KnwBand</title>
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Playfair+Display:wght@600;700&family=UnifrakturCook:wght@700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tampilan.css">
+  <link rel="stylesheet" href="css/komponen.css">
+  <link rel="stylesheet" href="css/musik.css">
+</head>
+<body id="atas">
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- kolom kiri: menu utama + daftar isi artis -->
+  <div class="rail">
+    <nav class="menu" aria-label="Menu utama">
+      <a href="mainmenu.html#home" class="item"><small>INDX.01</small><span>HOME</span><i>↘</i></a>
+      <a href="mainmenu.html#bands" class="item"><small>INDX.02</small><span>B4NDS</span><i>↘</i></a>
+      <a href="mainmenu.html#videos" class="item"><small>INDX.03</small><span>VIDEO5</span><i>↘</i></a>
+      <a href="musik.html" class="item aktif" aria-current="page"><small>INDX.04</small><span>MU5IC</span><i>↘</i></a>
+    </nav>
+
+    <nav class="toc" aria-label="Daftar isi">
+      <p class="toc-judul">Artis</p>
+      <a href="#artis-linkin-park"><b>01</b><span>Linkin Park</span></a><a href="#artis-bring-me-the-horizon"><b>02</b><span>Bring Me The Horizon</span></a><a href="#artis-avenged-sevenfold"><b>03</b><span>Avenged Sevenfold</span></a>
+    </nav>
+  </div>
+
+  <main>
+    <h1>MU5IC</h1>
+
+    <p class="intro">Klik sampul album untuk membaca makna dan lagu pilihannya. Pakai tombol panah di keyboard untuk pindah album.</p>
+
+    <!-- daftar artis & sampul dibuat otomatis oleh js/musik.js dari data di js/data-album.js -->
+    <div id="daftar-artis"></div>
+    <noscript><p class="catatan">Halaman ini membutuhkan JavaScript untuk menampilkan daftar album.</p></noscript>
+
+    <p class="catatan">Makna lagu dan album di halaman ini adalah rangkuman interpretasi umum. Ganti atau tambahkan versi sendiri sesuai pemaknaan kamu.</p>
+  </main>
+
+  <!-- jendela detail album (diisi oleh js/musik.js) -->
+  <dialog id="detail-album" class="detail-album" aria-labelledby="da-judul">
+    <button class="da-tutup" id="da-tutup" type="button" aria-label="Tutup">✕</button>
+    <div class="da-isi">
+      <figure class="da-cover"><img id="da-cover" alt=""></figure>
+      <div class="da-teks">
+        <p class="da-meta"><b id="da-tahun"></b><span id="da-artis"></span><em id="da-jenis"></em></p>
+        <h3 id="da-judul"></h3>
+        <p class="da-makna" id="da-makna"></p>
+        <ul class="lagu" id="da-lagu"></ul>
+        <div class="da-aksi">
+          <a class="tombol" id="da-yt" href="#" target="_blank" rel="noopener"><span>Dengarkan di YT Music</span><span class="panah" aria-hidden="true">↗</span></a>
+          <a class="tombol ghost" id="da-bio" href="#"><span>Biografi artis</span><span class="panah" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="da-nav">
+      <button id="da-prev" type="button">← Sebelumnya</button>
+      <span id="da-hitung"></span>
+      <button id="da-next" type="button">Berikutnya →</button>
+    </div>
+  </dialog>
+
+  <script src="js/data-album.js"></script>
+  <script src="js/musik.js"></script>
+  <script src="js/halaman.js"></script>
+</body>
+</html>

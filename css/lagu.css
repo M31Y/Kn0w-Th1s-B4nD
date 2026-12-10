@@ -1,0 +1,73 @@
+/* ==========================================================
+   lagu.css — pemutar lagu (mp3) di halaman biografi
+   ========================================================== */
+
+.lagu-kartu{
+  display:grid;grid-template-columns:132px minmax(0,1fr);gap:22px;align-items:center;
+  max-width:980px;margin:0 0 28px;padding:18px;
+  border:1px solid var(--garis);background:rgba(5,7,9,.62);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  transition:border-color .3s ease,background .3s ease;
+}
+.lagu-kartu:hover,.lagu-kartu.main{border-color:var(--putih)}
+.lagu-kartu.main{background:rgba(10,13,16,.78)}
+
+.lg-cover{display:block;width:132px;aspect-ratio:1;object-fit:cover;border:1px solid var(--garis)}
+.lg-judul{
+  font-family:'Playfair Display',serif;font-weight:600;font-size:clamp(20px,2.2vw,28px);line-height:1.2;
+}
+.lg-meta{font-size:13px;opacity:.7;margin-top:4px}
+
+.lg-kontrol{display:flex;align-items:center;gap:14px;margin-top:16px;flex-wrap:wrap}
+.lg-play{
+  flex:none;width:46px;height:46px;display:grid;place-items:center;cursor:pointer;
+  border:1px solid var(--putih);background:transparent;color:var(--putih);
+  transition:background .25s ease,color .25s ease,transform .25s ease;
+}
+.lg-play:hover,.lg-play:focus-visible{background:var(--putih);color:#0a0a0a;transform:translateY(-2px)}
+.lg-play svg{width:18px;height:18px;fill:currentColor}
+.lg-play .ic-jeda{display:none}
+.lagu-kartu.main .lg-play .ic-play{display:none}
+.lagu-kartu.main .lg-play .ic-jeda{display:block}
+
+.lg-waktu{font-size:12.5px;font-variant-numeric:tabular-nums;opacity:.8;white-space:nowrap}
+
+/* slider (posisi lagu & volume) */
+.lg-seek,.lg-vol{
+  -webkit-appearance:none;appearance:none;height:18px;background:transparent;cursor:pointer;
+  --p:0%;
+}
+.lg-seek{flex:1 1 200px;min-width:120px}
+.lg-vol{flex:0 0 84px}
+.lg-seek::-webkit-slider-runnable-track,.lg-vol::-webkit-slider-runnable-track{
+  height:3px;background:linear-gradient(90deg,var(--putih) var(--p),rgba(241,238,233,.22) var(--p));
+}
+.lg-seek::-moz-range-track,.lg-vol::-moz-range-track{height:3px;background:rgba(241,238,233,.22)}
+.lg-seek::-moz-range-progress,.lg-vol::-moz-range-progress{height:3px;background:var(--putih)}
+.lg-seek::-webkit-slider-thumb,.lg-vol::-webkit-slider-thumb{
+  -webkit-appearance:none;width:11px;height:11px;margin-top:-4px;border:0;border-radius:0;
+  background:var(--merah);transform:rotate(45deg);
+}
+.lg-seek::-moz-range-thumb,.lg-vol::-moz-range-thumb{width:11px;height:11px;border:0;border-radius:0;background:var(--merah);transform:rotate(45deg)}
+.lg-seek:focus-visible,.lg-vol:focus-visible{outline:2px solid var(--putih);outline-offset:3px}
+
+/* equalizer kecil, bergerak saat lagu diputar */
+.lg-eq{display:flex;align-items:flex-end;gap:3px;height:18px}
+.lg-eq span{width:3px;height:30%;background:var(--merah)}
+.lagu-kartu.main .lg-eq span{animation:eq 1s ease-in-out infinite}
+.lagu-kartu.main .lg-eq span:nth-child(2){animation-delay:.2s}
+.lagu-kartu.main .lg-eq span:nth-child(3){animation-delay:.4s}
+.lagu-kartu.main .lg-eq span:nth-child(4){animation-delay:.1s}
+@keyframes eq{0%,100%{height:25%}50%{height:100%}}
+
+.lg-error{display:none;margin-top:12px;font-size:12.5px;color:#ff8a8f}
+.lagu-kartu.rusak .lg-error{display:block}
+
+@media (max-width:560px){
+  .lagu-kartu{grid-template-columns:84px minmax(0,1fr);gap:14px;padding:14px}
+  .lg-cover{width:84px}
+  .lg-vol{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .lagu-kartu.main .lg-eq span{animation:none;height:70%}
+}
